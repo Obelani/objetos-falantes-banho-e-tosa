@@ -86,9 +86,6 @@ a{text-decoration:none;color:inherit}
 @media(max-width:540px){.bonus-grid{grid-template-columns:1fr;gap:16px}}
 .bonus-grid img{border-radius:10px;border:1px solid var(--borda);width:100%;transition:transform 0.2s,box-shadow 0.2s}
 .bonus-grid img:hover{transform:scale(1.03);box-shadow:0 4px 16px rgba(0,0,0,0.16)}
-.depo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:40px}
-@media(max-width:640px){.depo-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:12px;padding-bottom:12px;margin-bottom:32px;grid-template-columns:unset}.depo-grid img{flex:0 0 75vw;width:75vw;scroll-snap-align:center;border-radius:10px}}
-.depo-grid img{border-radius:10px;border:1px solid var(--borda);width:100%}
 .como-funciona-img{width:100%;max-width:572px;margin:0 auto;border-radius:12px;border:1px solid var(--borda)}
 @media(max-width:640px){.como-funciona-img{max-width:100%}}
 .alerta-promo{background:var(--cor-primaria-clara);border:2px solid var(--cor-primaria);border-radius:10px;padding:16px 24px;text-align:center;margin-bottom:36px}
@@ -138,6 +135,11 @@ footer{border-top:1px solid var(--borda);padding:24px 20px;text-align:center;col
 footer a{color:var(--cor-primaria);text-decoration:underline}
 .text-center{text-align:center}.mt-32{margin-top:32px}.mt-24{margin-top:24px}
 @media(max-width:640px){.secao{padding:48px 16px}.hero{padding:44px 16px 32px}.como-funciona-img{max-width:100%;border-radius:8px}.bonus-grid{grid-template-columns:1fr;gap:16px}.bonus-grid img{width:100%}}
+.zap3{container-type:inline-size;max-width:900px;margin:0 auto;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+.zap3-track{display:flex;width:max-content;animation:zap3 40s linear infinite}
+.zap3-track img{width:calc((100cqw - 32px)/3);margin-right:16px;aspect-ratio:9/16;object-fit:contain;background:#fff;border:1px solid #e5e7eb;border-radius:18px;display:block}
+@keyframes zap3{to{transform:translateX(-50%)}}
+@media(max-width:640px){.zap3-track{animation-duration:30s}.zap3-track img{width:62cqw;margin-right:12px}}
 </style>
 <script>
 (function(s,e,n,t,i){s[n]=s[n]||function(){(s[n].q=s[n].q||[]).push(arguments)};
@@ -262,16 +264,25 @@ e.head.appendChild(js)})(window,document,'sentinel','https://track.objfalantes.o
 <section class="secao bg-cinza">
   <div class="container">
     <h2 class="secao-titulo">Veja o Que Estão <span class="destaque">Falando</span></h2>
-    <p class="secao-sub">🔥 Donos de negócios que já usaram o pacote</p>
-    <div class="depo-grid">
-      <img src="depo_1.webp" alt="Depoimento 1" loading="lazy"><img src="depo_2.webp" alt="Depoimento 2" loading="lazy">
-      <img src="depo_3.webp" alt="Depoimento 3" loading="lazy"><img src="depo_4.webp" alt="Depoimento 4" loading="lazy">
-    </div>
-    <section class="phone-video-section"><div class="phone-video-grid">
-    <div class="phone-card"><div class="phone-frame"><div class="phone-notch"></div><div class="video-host"><video src="depoimento-1.mp4" width="100%" height="100%" style="aspect-ratio:9/16;object-fit:cover;" playsinline preload="metadata" controls controlsList="nodownload nofullscreen noplaybackrate noremoteplayback" disablePictureInPicture oncontextmenu="return false;"></video></div><div class="tap-center" onclick="ativarVideo(this)"></div></div></div>
-    <div class="phone-card"><div class="phone-frame"><div class="phone-notch"></div><div class="video-host"><video src="depoimento-2.mp4" width="100%" height="100%" style="aspect-ratio:9/16;object-fit:cover;" playsinline preload="metadata" controls controlsList="nodownload nofullscreen noplaybackrate noremoteplayback" disablePictureInPicture oncontextmenu="return false;"></video></div><div class="tap-center" onclick="ativarVideo(this)"></div></div></div>
-    <div class="phone-card"><div class="phone-frame"><div class="phone-notch"></div><div class="video-host"><video src="depoimento-3.mp4" width="100%" height="100%" style="aspect-ratio:9/16;object-fit:cover;" playsinline preload="metadata" controls controlsList="nodownload nofullscreen noplaybackrate noremoteplayback" disablePictureInPicture oncontextmenu="return false;"></video></div><div class="tap-center" onclick="ativarVideo(this)"></div></div></div>
-    </div></section>
+    <p class="secao-sub">Conversas de quem já usa o pacote</p>
+    <div class="zap3"><div class="zap3-track">
+      <img src="zap_1.webp" alt="Depoimento de cliente no WhatsApp 1" width="366" height="632">
+      <img src="zap_2.webp" alt="Depoimento de cliente no WhatsApp 2" width="366" height="632">
+      <img src="zap_3.webp" alt="Depoimento de cliente no WhatsApp 3" width="366" height="632">
+      <img src="zap_4.webp" alt="Depoimento de cliente no WhatsApp 4" width="366" height="632">
+      <img src="zap_5.webp" alt="Depoimento de cliente no WhatsApp 5" width="366" height="632">
+      <img src="zap_6.webp" alt="Depoimento de cliente no WhatsApp 6" width="366" height="632">
+      <img src="zap_7.webp" alt="Depoimento de cliente no WhatsApp 7" width="366" height="632">
+      <img src="zap_8.webp" alt="Depoimento de cliente no WhatsApp 8" width="366" height="632">
+      <img src="zap_1.webp" alt="" aria-hidden="true" width="366" height="632">
+      <img src="zap_2.webp" alt="" aria-hidden="true" width="366" height="632">
+      <img src="zap_3.webp" alt="" aria-hidden="true" width="366" height="632">
+      <img src="zap_4.webp" alt="" aria-hidden="true" width="366" height="632">
+      <img src="zap_5.webp" alt="" aria-hidden="true" width="366" height="632">
+      <img src="zap_6.webp" alt="" aria-hidden="true" width="366" height="632">
+      <img src="zap_7.webp" alt="" aria-hidden="true" width="366" height="632">
+      <img src="zap_8.webp" alt="" aria-hidden="true" width="366" height="632">
+    </div></div>
   </div>
 </section>
 
